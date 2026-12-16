@@ -41,14 +41,14 @@ Mon objectif est de développer progressivement mes compétences et de concevoir
 | Data Science | Exploration et analyse de données |
 | Statistical Analysis | Analyses et modélisations statistiques |
 | Data Visualization | Création de graphiques et tableaux de bord |
-| Web Applications | Développement d'applications interactives |
+| Web Applications | Développement d'applications web |
 
 ## 🚀 Mes objectifs
 
 - Approfondir mes compétences en développement logiciel.
 - Maîtriser davantage Java et Python.
 - Développer mes compétences en Data Science.
-- Concevoir des applications interactives.
+- Concevoir des applications web .
 - Réaliser des projets concrets et documentés.
 - Collaborer avec d'autres développeurs.
 
