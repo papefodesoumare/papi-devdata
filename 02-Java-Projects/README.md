@@ -1,4 +1,3 @@
-
 # 🚀 Java Projects
 
 ### Building • Developing • Innovating
@@ -74,7 +73,7 @@ Chaque projet important sera accompagné d'une documentation présentant :
 
 - Description et objectifs.
 - Fonctionnalités principales.
-- Technologies utilisées.
+- Technologies utilisées. 
 - Instructions d'installation et d'exécution.
 - Captures d'écran lorsque nécessaire.
 
